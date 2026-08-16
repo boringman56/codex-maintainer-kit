@@ -1,0 +1,7 @@
+{
+  "bug": ["bug", "crash", "broken", "regression", "failing", "error"],
+  "documentation": ["docs", "readme", "typo", "spelling", "wording"],
+  "release": ["release", "publish", "version", "changelog"],
+  "security": ["security", "vulnerability", "cve", "auth", "secret"],
+  "enhancement": ["feature", "enhancement", "new", "support"]
+}

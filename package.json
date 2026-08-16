@@ -1,0 +1,25 @@
+{
+  "name": "codex-maintainer-kit",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "cmk": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node ./src/index.js",
+    "demo": "node ./src/index.js \"fix failing tests and update release notes\"",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "open-source",
+    "maintenance",
+    "triage",
+    "codex",
+    "github-action"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
